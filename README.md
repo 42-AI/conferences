@@ -6,6 +6,8 @@ Repository containing all supporting materials for past 42AI conferences and eve
 
 ## 2025
 
+##### [June 26th, 42 Paris - Mathieu Perez, Collective - 42AI N3XT!](https://github.com/42-AI/conferences/blob/main/20250626-42AI_N3XT.pdf)
+
 ##### [February 3rd, 42 Paris - Pierina Camarena - Technical Paths to AI Safety](https://github.com/42-AI/conferences/blob/main/20250203-Technical_paths_to_AI_safety.pdf)
 
 ## 2024 
